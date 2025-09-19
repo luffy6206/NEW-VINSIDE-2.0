@@ -15,13 +15,23 @@ export default function Index() {
               Vinside: Understand, track, and improve your mental health
             </h1>
             <p className="mt-4 text-muted-foreground text-lg">
-              Take clinically-backed assessments like PHQ-9, chat with a supportive bot, explore curated resources, and visualize your well-being over time.
+              Take clinically-backed assessments like PHQ-9, chat with a
+              supportive bot, explore curated resources, and visualize your
+              well-being over time.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a href="/survey"><Button size="lg">Start PHQ-9</Button></a>
-              <a href="/resources"><Button size="lg" variant="secondary">Explore Resources</Button></a>
+              <a href="/survey">
+                <Button size="lg">Start PHQ-9</Button>
+              </a>
+              <a href="/resources">
+                <Button size="lg" variant="secondary">
+                  Explore Resources
+                </Button>
+              </a>
             </div>
-            <div className="mt-6 text-xs text-muted-foreground">Private by default. Your data never leaves your browser.</div>
+            <div className="mt-6 text-xs text-muted-foreground">
+              Private by default. Your data never leaves your browser.
+            </div>
           </div>
           <div className="relative">
             <div className="absolute -top-8 -left-8 h-28 w-28 rounded-full bg-cyan-200/60 blur-2xl" />
@@ -29,23 +39,31 @@ export default function Index() {
             <div className="relative grid gap-4">
               <Card className="shadow-lg">
                 <CardContent className="p-6">
-                  <div className="text-sm font-semibold text-muted-foreground">Assessment</div>
+                  <div className="text-sm font-semibold text-muted-foreground">
+                    Assessment
+                  </div>
                   <div className="mt-1 text-xl font-bold">PHQ-9 Survey</div>
                   <div className="mt-2 h-2 w-full rounded-full bg-secondary" />
-                  <div className="mt-3 text-sm text-muted-foreground">Track your mood with a 9-question checklist</div>
+                  <div className="mt-3 text-sm text-muted-foreground">
+                    Track your mood with a 9-question checklist
+                  </div>
                 </CardContent>
               </Card>
               <div className="grid grid-cols-2 gap-4">
                 <Card className="shadow-md">
                   <CardContent className="p-5">
-                    <div className="text-sm font-semibold text-muted-foreground">Chat</div>
+                    <div className="text-sm font-semibold text-muted-foreground">
+                      Chat
+                    </div>
                     <div className="mt-1 font-bold">Supportive Bot</div>
                     <div className="mt-2 h-10 w-full rounded-md bg-gradient-to-r from-cyan-400/30 to-indigo-400/30" />
                   </CardContent>
                 </Card>
                 <Card className="shadow-md">
                   <CardContent className="p-5">
-                    <div className="text-sm font-semibold text-muted-foreground">Dashboard</div>
+                    <div className="text-sm font-semibold text-muted-foreground">
+                      Dashboard
+                    </div>
                     <div className="mt-1 font-bold">Progress</div>
                     <div className="mt-2 h-10 w-full rounded-md bg-gradient-to-r from-indigo-400/30 to-cyan-400/30" />
                   </CardContent>
@@ -58,9 +76,18 @@ export default function Index() {
 
       <section className="container py-16">
         <div className="grid md:grid-cols-3 gap-6">
-          <Feature title="Evidence-based" desc="Built around the clinically-validated PHQ-9 questionnaire." />
-          <Feature title="Gentle support" desc="A simple chat to help you reflect and feel heard." />
-          <Feature title="Clarity over time" desc="Charts and trends to visualize your well-being journey." />
+          <Feature
+            title="Evidence-based"
+            desc="Built around the clinically-validated PHQ-9 questionnaire."
+          />
+          <Feature
+            title="Gentle support"
+            desc="A simple chat to help you reflect and feel heard."
+          />
+          <Feature
+            title="Clarity over time"
+            desc="Charts and trends to visualize your well-being journey."
+          />
         </div>
       </section>
     </div>

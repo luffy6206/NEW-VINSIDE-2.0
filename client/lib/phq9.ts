@@ -12,8 +12,14 @@ export const phq9Questions: string[] = [
 
 export type PHQ9Interpretation = "Minimal" | "Mild" | "Moderate" | "Severe";
 
-export function scorePHQ9(answers: number[]): { total: number; interpretation: PHQ9Interpretation } {
-  const total = answers.reduce((sum, v) => sum + (typeof v === "number" ? v : 0), 0);
+export function scorePHQ9(answers: number[]): {
+  total: number;
+  interpretation: PHQ9Interpretation;
+} {
+  const total = answers.reduce(
+    (sum, v) => sum + (typeof v === "number" ? v : 0),
+    0,
+  );
   let interpretation: PHQ9Interpretation = "Minimal";
   if (total <= 4) interpretation = "Minimal";
   else if (total <= 9) interpretation = "Mild";

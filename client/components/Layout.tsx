@@ -18,7 +18,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <footer className="border-t">
         <div className="container py-8 text-sm text-muted-foreground flex flex-col md:flex-row items-center justify-between gap-4">
           <p>© {new Date().getFullYear()} Vinside. All rights reserved.</p>
-          <p className="opacity-80">For informational purposes only. Not medical advice.</p>
+          <p className="opacity-80">
+            For informational purposes only. Not medical advice.
+          </p>
         </div>
       </footer>
     </div>
@@ -52,11 +54,18 @@ function Header() {
             </NavLink>
           ))}
           <a href="/survey">
-            <Button size="sm" className="hidden md:inline-flex">Take PHQ-9</Button>
+            <Button size="sm" className="hidden md:inline-flex">
+              Take PHQ-9
+            </Button>
           </a>
         </nav>
         <div className="md:hidden">
-          <Button variant="ghost" size="icon" aria-label="Toggle menu" onClick={() => setOpen((v) => !v)}>
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label="Toggle menu"
+            onClick={() => setOpen((v) => !v)}
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
