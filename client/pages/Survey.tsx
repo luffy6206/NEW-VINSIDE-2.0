@@ -88,7 +88,7 @@ export default function Survey() {
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
                   <div className="text-sm font-semibold text-muted-foreground">Your PHQ-9 Score</div>
-                  <div className="text-3xl font-extrabold mt-1">{answers.reduce((a, b) => a + (b >= 0 ? b : 0), 0)}</div>
+                  <div className="text-3xl font-extrabold mt-1">{total}</div>
                 </div>
                 <div>
                   <div className="text-sm font-semibold text-muted-foreground">Interpretation</div>
